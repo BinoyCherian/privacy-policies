@@ -1,6 +1,6 @@
 # PureSpeed — Privacy Policy
 
-**Effective date: 27 December 2026**
+**Effective date: 29 December 2026**
 
 PureSpeed is a GPS speedometer and trip recorder for Android. This policy explains how the app handles information.
 
@@ -8,7 +8,7 @@ PureSpeed is a GPS speedometer and trip recorder for Android. This policy explai
 
 PureSpeed uses your precise location to show your speed, trip distance, maximum and average speed and GPS accuracy, and to record the route of your trip so it can be shown on a map. Location readings are obtained through the location service of Google Play services, which is covered by Google's own privacy policy.
 
-Your trips and routes are stored only on your phone. The developer does not receive them. The app has no account system, advertising SDK or analytics SDK, and does not sell your information.
+Your trips and routes are stored only on your phone. Your settings, such as the speed unit and screen-off recording, are also stored only on your phone. The developer does not receive them. The app has no account system, advertising SDK or analytics SDK, and does not sell your information.
 
 ## Recording with the screen off
 
@@ -16,7 +16,7 @@ This is off unless you turn it on. When it is on and a trip is running, PureSpee
 
 ## Maps and the internet
 
-The app uses the internet only to download the map. Map images and styles come from [OpenFreeMap](https://openfreemap.org), using data from OpenStreetMap. Like any web request, this shows the map provider your IP address and which area of the map is being loaded. Your trips, speed readings and route line are not sent. Speed and trip recording work without a connection; the route is then drawn on a plain background.
+The app uses the internet only to download the map. Map images and styles come from [OpenFreeMap](https://openfreemap.org), using data from OpenStreetMap. Like any web request, this shows the map provider your IP address and which area of the map is being loaded. Your trips, speed readings and route line are not sent. Speed and trip recording work without a connection; the route is then drawn on a plain background. The map component may keep downloaded map data on your phone so it does not have to be fetched again.
 
 ## Export and sharing
 
@@ -37,6 +37,8 @@ PureSpeed is intended for adults aged 18 and over.
 ## Changes and contact
 
 This policy may be updated when the app's functionality changes.
+
+If you email us, we receive your email address and whatever you include, such as copied logs, and use it only to answer you.
 
 For privacy questions or requests, contact:
 
