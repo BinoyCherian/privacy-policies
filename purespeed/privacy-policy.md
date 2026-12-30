@@ -1,8 +1,8 @@
 # PureSpeed — Privacy Policy
 
-**Effective date: 29 December 2026**
+**Effective date: 30 December 2026**
 
-PureSpeed is a GPS speedometer and trip recorder for Android. This policy explains how the app handles information.
+PureSpeed is a GPS speedometer and trip recorder for Android by Binoy Cherian. This policy explains how the app handles information.
 
 ## Information and permissions
 
@@ -26,6 +26,10 @@ If you choose **Export**, the app creates a GPX file containing the route and ti
 
 The app keeps a limited diagnostic log in memory while it is running. Entries can include device model, Android version, permission and GPS status, timestamps, GPS accuracy, and speed readings. Logs are not uploaded. If you choose **Copy Logs**, the app copies the diagnostic text to your device clipboard so you can share it yourself. You can clear the log from within the app.
 
+## Security
+
+Trips, routes and settings are kept in the app's private storage on your phone, which other apps cannot normally read. Map downloads use HTTPS. Files you export or logs you copy are no longer protected by the app once they leave it.
+
 ## Data retention and deletion
 
 The current trip and the trips you save stay on your phone until you delete them. **Stop** moves the current trip to past trips; **Continue this trip** on the summary brings it back. A trip with no movement for 30 minutes is stopped and saved automatically. In **Past trips** you can delete one trip or all of them. Clearing the app's data or uninstalling it also removes everything. The app is excluded from Android backup.
@@ -38,8 +42,8 @@ PureSpeed is intended for adults aged 18 and over.
 
 This policy may be updated when the app's functionality changes.
 
-If you email us, we receive your email address and whatever you include, such as copied logs, and use it only to answer you.
+If you email us, we receive your email address and whatever you include, such as copied logs, and use it only to answer you. To ask us to delete that email, write to the same address.
 
-For privacy questions or requests, contact:
+Developer: Binoy Cherian. For privacy questions or requests, contact:
 
 **Email:** binoy.cherian.pro@gmail.com
