@@ -1,6 +1,6 @@
 # PureSpeed — Privacy Policy
 
-**Effective date: 27 December 2026**
+**Effective date: 30 December 2026**
 
 PureSpeed is a GPS speedometer and trip recorder for Android. This policy explains how the app handles information.
 
@@ -29,6 +29,10 @@ The app keeps a limited diagnostic log in memory while it is running. Entries ca
 ## Data retention and deletion
 
 The current trip and the trips you save stay on your phone until you delete them. **Stop** moves the current trip to past trips; **Continue this trip** on the summary brings it back. A trip with no movement for 30 minutes is stopped and saved automatically. In **Past trips** you can delete one trip or all of them. Clearing the app's data or uninstalling it also removes everything. The app is excluded from Android backup.
+
+## Terms of Use
+
+The app asks you to accept its [Terms of Use](https://github.com/BinoyCherian/PureSpeed/blob/main/docs/terms-of-use.md) before first use. Only the number of the accepted version is saved, on your phone. It is not sent to the developer or anyone else. Clearing the app's data or uninstalling it removes it.
 
 ## Children
 
